@@ -1,0 +1,103 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin Cine",
+      "email": "admin@cine.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Juan Perez",
+      "email": "juan@cine.com",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "name": "Maria Lopez",
+      "email": "maria@cine.com",
+      "password": "123456",
+      "role": "user"
+    }
+  ],
+  "functions": [
+    {
+      "id": 1,
+      "movie": "Dune: Part Two",
+      "room": "Sala 1",
+      "date": "2026-06-10",
+      "time": "15:00",
+      "totalSeats": 100,
+      "availableSeats": 80,
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "movie": "Oppenheimer",
+      "room": "Sala 2",
+      "date": "2026-06-10",
+      "time": "18:30",
+      "totalSeats": 80,
+      "availableSeats": 80,
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "movie": "Alien: Romulus",
+      "room": "Sala 3",
+      "date": "2026-06-11",
+      "time": "20:00",
+      "totalSeats": 60,
+      "availableSeats": 60,
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "movie": "Deadpool & Wolverine",
+      "room": "Sala 1",
+      "date": "2026-06-12",
+      "time": "21:00",
+      "totalSeats": 100,
+      "availableSeats": 100,
+      "status": "cancelled"
+    },
+    {
+      "id": 5,
+      "movie": "Spider 4",
+      "room": "Sala 3",
+      "date": "2026-06-22",
+      "time": "21:13",
+      "totalSeats": 100,
+      "availableSeats": 97,
+      "status": "active"
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "userId": 2,
+      "functionId": 1,
+      "tickets": 2,
+      "reservedAt": "2026-06-05",
+      "status": "confirmed"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "functionId": 1,
+      "tickets": 18,
+      "reservedAt": "2026-06-05",
+      "status": "confirmed"
+    },
+    {
+      "userId": 1,
+      "functionId": 5,
+      "tickets": 3,
+      "reservedAt": "2026-06-05",
+      "status": "pending",
+      "id": 3
+    }
+  ]
+}
